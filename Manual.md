@@ -20,6 +20,7 @@ In the following paragraphs i will be doing research about how i can receive dat
 
 # Supplies
 * Google calendar (to see the schedule of the user)
+* Google app script (to connect google calendar)
 * Arduino kit (going to be using led light as the signal receiver aka as the heater/ airco)
 * Arduino Fastled code
 
@@ -30,9 +31,7 @@ I will have to modify the fastled code, adding an if else statement to it and se
 Hopefully this will work out, if not i will be telling in the chapter Error what exactly went wrong. 
 
 # Code
-
-
-
+I got the code to connect google calendar through https://github.com/SensorsIot/Reminder-with-Google-Calender. He also has an tutorial how to implement the code https://www.youtube.com/watch?v=sm1-l5-z3ag&t=467s
 
 **Fastled code**
 ```
@@ -109,7 +108,9 @@ void loop() {
 
 
 # Error 
-
+1. Zapier was being recommended to me for being 
+2. I couldn't run the code in google app script, i kept getting this error. I googled this and it means the variables aren't correct, i tried everything even tried to put my own variables, but it wasn't working out. 
+<img width="836" alt="Schermafbeelding 2022-10-27 om 14 01 10" src="https://user-images.githubusercontent.com/94360732/198278949-dcbbcb57-9501-4531-9b82-86bb0d8920d2.png">
 
 
 
