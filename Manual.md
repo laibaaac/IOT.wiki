@@ -19,10 +19,28 @@ See picture below te get a better view.
 In the following paragraphs i will be doing research about how i can receive data from google calendar and send it to the cooling/ heating system. This will not be easy because there are different API's connected and in order to work i have to combine them all. 
 
 # Supplies
-* [Zapier](https://zapier.com)(Zapier is an online automation tool that connects your apps and services. You can connect two or more apps to automate repetitive tasks without coding or relying on developers to build the integration.)
+* [Zapier](https://zapier.com) (Zapier is an online automation tool that connects your apps and services. You can connect two or more apps to automate repetitive tasks without coding or relying on developers to build the integration.)
 * Google calendar (to see the schedule of the user)
 * Arduino kit (going to be using led light as the signal receiver aka as the heater/ airco)
 * Arduino Fastled code
+
+# Method 
+First of all i will try to connect Zapier to Arduino, on Zapier google calendar is already linked. When Zapier is linked then you can say i am receiving data from the users google calendar. The next step will be using the data to cool down or heat up the house, in other words led lights reacting to it. 
+I will have to modify the fastled code, adding an if else statement to it and setting the data in the if else statement. 
+Hopefully this will work out, if not i will be telling in the chapter Error what exactly went wrong. 
+
+# Code
+
+
+
+* Error 
+
+
+* Reflection 
+
+
+
+# Sources
 
  
 
