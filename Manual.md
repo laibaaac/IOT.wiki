@@ -10,7 +10,22 @@ The user can operate Haava via various devices and Haava can also be operated in
 This way the user always ends up in a heated/cooled house.
 
 # Link with the internet
-First of all Haava is linked with google agenda, Haava needs to see the schedule of the user. After receiving the schedule of the day, Haava will have to control the equipment according to the temperature. For that we need a temperature monitor. The temperature in the house has to be constantly measured, in order to provide the house the right heating/ cooling. 
-See picture below.
+First of all Haava is linked with google calendar, Haava needs to see the schedule of the user. After receiving the schedule of the day, Haava will have to control the equipment according to the temperature. For that we need a temperature monitor. The temperature in the house has to be constantly measured, in order to provide the house the right heating/ cooling. 
+So Haava is connected with the internet by getting data from google calendar and monitoring the right temperature to be able to use the right equipment. 
+See picture below te get a better view.
 
 ![image](https://user-images.githubusercontent.com/94360732/198185218-efe57289-bec4-4d8a-bd29-30571b0f6f36.png)
+
+In the following paragraphs i will be doing research about how i can receive data from google calendar and send it to the cooling/ heating system. This will not be easy because there are different API's connected and in order to work i have to combine them all. 
+
+# Supplies
+* [Zapier](https://zapier.com)(Zapier is an online automation tool that connects your apps and services. You can connect two or more apps to automate repetitive tasks without coding or relying on developers to build the integration.)
+* Google calendar (to see the schedule of the user)
+* Arduino kit (going to be using led light as the signal receiver aka as the heater/ airco)
+* Arduino Fastled code
+
+ 
+
+
+ 
+
