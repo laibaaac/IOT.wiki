@@ -110,14 +110,18 @@ void loop() {
 # Error 
 1. Zapier was being recommended to me for being 
 2. I couldn't run the code in google app script, i kept getting this error. I googled this and it means the variables aren't correct, i tried everything even tried to put my own variables, but it wasn't working out. 
-<img width="836" alt="Schermafbeelding 2022-10-27 om 14 01 10" src="https://user-images.githubusercontent.com/94360732/198278949-dcbbcb57-9501-4531-9b82-86bb0d8920d2.png">
 
+<img width="1111" alt="Schermafbeelding 2022-10-27 om 14 12 34" src="https://user-images.githubusercontent.com/94360732/198281103-00c12ab8-aeed-40ff-8a66-adc6b1c8994a.png">
 
 
 
 <img width="886" alt="Schermafbeelding 2022-10-27 om 14 07 19" src="https://user-images.githubusercontent.com/94360732/198280128-285715f2-657f-4bc5-b068-b96a899cbe8a.png">
 
+I also tried to run the debugger and it also stated that the value was undefined, but that doesn't make any sense because it's defined if you scroll up. 
+<img width="286" alt="Schermafbeelding 2022-10-27 om 14 11 23" src="https://user-images.githubusercontent.com/94360732/198281015-c0044180-2ab1-42cd-adea-4786756383cc.png">
 
+
+I was so frustrated that i gave up. 
 
 # Reflection 
 I didn't honestly spend that much time, if i had taken the whole week, maybe i could have figured out how to exactly work with google calendar  and how to connect it. Also i would have taken more time to do more research about this method, because i wanted to use Zapier also but i just couldn't figure it out. My C++ skills are really bad, but i wanted to more with arduino and learn more about it, i did eventually dive deeper then ubicomp. I am still sad that it didn't work out, but next time i know how to do it better.  
