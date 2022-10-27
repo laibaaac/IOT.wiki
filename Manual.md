@@ -121,6 +121,7 @@ I also tried to run the debugger and it also stated that the value was undefined
 <img width="286" alt="Schermafbeelding 2022-10-27 om 14 11 23" src="https://user-images.githubusercontent.com/94360732/198281015-c0044180-2ab1-42cd-adea-4786756383cc.png">
 
 
+
 I was so frustrated that i gave up. 
 
 # Reflection 
