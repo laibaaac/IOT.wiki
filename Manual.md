@@ -118,6 +118,7 @@ void loop() {
 <img width="886" alt="Schermafbeelding 2022-10-27 om 14 07 19" src="https://user-images.githubusercontent.com/94360732/198280128-285715f2-657f-4bc5-b068-b96a899cbe8a.png">
 
 I also tried to run the debugger and it also stated that the value was undefined, but that doesn't make any sense because it's defined if you scroll up. 
+
 <img width="286" alt="Schermafbeelding 2022-10-27 om 14 11 23" src="https://user-images.githubusercontent.com/94360732/198281015-c0044180-2ab1-42cd-adea-4786756383cc.png">
 
 
