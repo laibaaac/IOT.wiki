@@ -10,5 +10,7 @@ The user can operate Haava via various devices and Haava can also be operated in
 This way the user always ends up in a heated/cooled house.
 
 #Link with the internet
-First of all Haava is linked with google agenda, Haava needs to see the schedule of the user. After receiving the schedule of the day, Haava will have to control the equipment according to the temperature. For that we need a temperature monitor. The temperature in the house has to be constantly measured, in order to provide the house the right heating/ cooling. See picture below.
+First of all Haava is linked with google agenda, Haava needs to see the schedule of the user. After receiving the schedule of the day, Haava will have to control the equipment according to the temperature. For that we need a temperature monitor. The temperature in the house has to be constantly measured, in order to provide the house the right heating/ cooling. 
+See picture below.
+
 ![image](https://user-images.githubusercontent.com/94360732/198185218-efe57289-bec4-4d8a-bd29-30571b0f6f36.png)
