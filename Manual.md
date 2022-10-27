@@ -113,6 +113,8 @@ void loop() {
 <img width="836" alt="Schermafbeelding 2022-10-27 om 14 01 10" src="https://user-images.githubusercontent.com/94360732/198278949-dcbbcb57-9501-4531-9b82-86bb0d8920d2.png">
 
 
+
+
 <img width="886" alt="Schermafbeelding 2022-10-27 om 14 07 19" src="https://user-images.githubusercontent.com/94360732/198280128-285715f2-657f-4bc5-b068-b96a899cbe8a.png">
 
 
