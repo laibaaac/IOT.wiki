@@ -35,7 +35,8 @@ Hopefully this will work out, if not i will be telling in the chapter Error what
 
 
 **Fastled code**
-`#include <FastLED.h>
+```
+#include <FastLED.h>
 
 // How many leds in your strip?
 #define NUM_LEDS 17
@@ -104,7 +105,7 @@ void loop() {
   FastLED.show();
   delay(500);
 }
-`
+```
 
 
 # Error 
