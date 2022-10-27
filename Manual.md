@@ -27,6 +27,7 @@ In the following paragraphs i will be doing research about how i can receive dat
 # Method 
 First of all i will try to connect Zapier to Arduino, on Zapier google calendar is already linked. When Zapier is linked then you can say i am receiving data from the users google calendar. The next step will be using the data to cool down or heat up the house, in other words led lights reacting to it. 
 I will have to modify the fastled code, adding an if else statement to it and setting the data in the if else statement. 
+
 Hopefully this will work out, if not i will be telling in the chapter Error what exactly went wrong. 
 
 # Code
