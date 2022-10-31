@@ -108,7 +108,7 @@ void loop() {
 
 
 # Error 
-1. Zapier was being recommended to me for being 
+1. Zapier was being recommended to me for using google calendar, it is a tool that helps you automate repetitive tasks between two or more apps—no code necessary. You can easily link google calendar, but it's quite new for me, so i did not end up using it. There were also not a lot of video's tutorials on how to link google calendar to the arduino. That's why i chose for another method. 
 2. I couldn't run the code in google app script, i kept getting this error. I googled this and it means the variables aren't correct, i tried everything even tried to put my own variables, but it wasn't working out. 
 
 <img width="1111" alt="Schermafbeelding 2022-10-27 om 14 12 34" src="https://user-images.githubusercontent.com/94360732/198281103-00c12ab8-aeed-40ff-8a66-adc6b1c8994a.png">
