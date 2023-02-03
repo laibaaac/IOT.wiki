@@ -29,7 +29,9 @@ In the following paragraphs i will be doing research about how i can receive dat
 First of all i will try to connect google calendar to Arduino. When google calendar is linked, Then you can say i am receiving data from the users google calendar. The next step will be using the data to cool down or heat up the house, in other words led lights reacting to it. 
 I will have to modify the fastled code, adding an if else statement to it and setting the data in the if else statement. 
 
-Hopefully this will work out, if not i will be telling in the chapter Error what exactly went wrong. 
+Hopefully this will work out, if not i will be telling in the chapter Error what exactly went wrong.
+
+I will try out 2 methods through google script and zapier (see down below in error) 
 
 # Code
 I got the code to connect google calendar through https://github.com/SensorsIot/Reminder-with-Google-Calender. He also has an tutorial how to implement the code https://www.youtube.com/watch?v=sm1-l5-z3ag&t=467s
