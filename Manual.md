@@ -23,6 +23,7 @@ In the following paragraphs i will be doing research about how i can receive dat
 * Google app script (to connect google calendar)
 * Arduino kit (going to be using led light as the signal receiver aka as the heater/ airco)
 * Arduino Fastled code
+* Zappier 
 
 # Method 
 First of all i will try to connect google calendar to Arduino. When google calendar is linked, Then you can say i am receiving data from the users google calendar. The next step will be using the data to cool down or heat up the house, in other words led lights reacting to it. 
@@ -33,7 +34,26 @@ Hopefully this will work out, if not i will be telling in the chapter Error what
 # Code
 I got the code to connect google calendar through https://github.com/SensorsIot/Reminder-with-Google-Calender. He also has an tutorial how to implement the code https://www.youtube.com/watch?v=sm1-l5-z3ag&t=467s
 
+**How to**
+To start grab your arduino board, LEDstrip and usb kabel (to connect to the laptop). Now we will start putting the wires of the LEDstrip on the board, so we can succesfully upload the code and let the LEDstrip work. 
+First of all connect the board with the usb kabel
+Put the 5V wire (ledstript) on 3V3 (arduino board) 
+The middle wire Din (LEDstrip) on D5 (arduino board)
+The GND (LEDstrip) wire on GND (arduino board)
+
+![](file:///Users/laiba/Desktop/f5a42c4c-8319-4cd0-b62d-29340eb2b4a8.jpg)
+
+
+
+**Common problems are**
+* The wires aren't connected properly to the board, if they are not connected properly to the board, check again if the wires are intact with the LEDstrip. Also check if they are rightfully connected to the board. (check the pictures above)
+* Another mistakes can be that the board isn't connected to the laptop/ pc. restart the arduino program, try restarting the device or trying to plug the arduino board through another portal. 
+
+
+
+
 **Fastled code**
+Put this code in your arduino file
 ```
 #include <FastLED.h>
 
