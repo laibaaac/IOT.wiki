@@ -41,7 +41,7 @@ Put the 5V wire (ledstript) on 3V3 (arduino board)
 The middle wire Din (LEDstrip) on D5 (arduino board)
 The GND (LEDstrip) wire on GND (arduino board)
 
-![ f5a42c4c-8319-4cd0-b62d-29340eb2b4a8](img width="350" https://user-images.githubusercontent.com/94360732/216522825-db4e8481-c5da-476d-b1f0-f1dad0828b61.jpg)
+![img width="350" f5a42c4c-8319-4cd0-b62d-29340eb2b4a8](https://user-images.githubusercontent.com/94360732/216522825-db4e8481-c5da-476d-b1f0-f1dad0828b61.jpg)
 ![img width="350" 94fe6a03-f624-42cd-9484-2d8ce27b2666](https://user-images.githubusercontent.com/94360732/216522849-f4811dac-3a1f-4c3c-80ca-795e1ddb92c8.jpg)
 ![img width="350" 687eb419-9b63-415b-ada5-28bc6c407cb2](https://user-images.githubusercontent.com/94360732/216522865-6a7cf0c3-8410-40be-9b15-8c891835c232.jpg)
 
