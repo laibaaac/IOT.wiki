@@ -150,7 +150,7 @@ Then i tried to connect it with arduino, but i couldn't find the arduino
 
 Yeah from there i didn't know where to go, because all i could see is an example code that i can't use. The example is a basic code and my details aren't in it. I was trying to find new articles about connecting the arduino (because they underwent new changes), but sadly enough i couldn’t find them. So i had to give up sadly
 
-2. I couldn't run the code in google app script, i kept getting this error. I googled this and it means the variables aren't correct, i tried everything even tried to put my own variables, but it wasn't working out. 
+2. Because the zapier method didn't work out i went with the google calendar option, but there was also an error. I couldn't run the code in google app script, i kept getting this error. I googled this and it means the variables aren't correct, i tried everything even tried to put my own variables, but it wasn't working out. 
 
 <img width="1111" alt="Schermafbeelding 2022-10-27 om 14 12 34" src="https://user-images.githubusercontent.com/94360732/198281103-00c12ab8-aeed-40ff-8a66-adc6b1c8994a.png">
 
