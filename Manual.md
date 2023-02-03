@@ -50,7 +50,10 @@ The GND (LEDstrip) wire on GND (arduino board)
 * The wires aren't connected properly to the board, if they are not connected properly to the board, check again if the wires are intact with the LEDstrip. Also check if they are rightfully connected to the board. (check the pictures above)
 * Another mistakes can be that the board isn't connected to the laptop/ pc. restart the arduino program, try restarting the device or trying to plug the arduino board through another portal. 
 
-
+# Code
+Open your arduino and create a new file (check if the board and port is connected, go to tools!!)
+1. Sketch > include library > Manage Libraries…
+1. Install Neopixel - By Adafruit 
 
 
 **Fastled code** 
@@ -128,14 +131,28 @@ void loop() {
   delay(500);
 }
 ```
+# Not working? 
+After this you should have a LEDstrip that lights up! 
+* if not look at the code again and try uploading it again. 
+* Also look if the board is connected go to tools and check the board and port. 
+* look if the board and wires are connected properly. 
 
 
 # Error 
-1. Zapier was being recommended to me for using google calendar, it is a tool that helps you automate repetitive tasks between two or more apps—no code necessary. You can easily link google calendar, but it's quite new for me, so i did not end up using it. There were also not a lot of video's tutorials on how to link google calendar to the arduino. That's why i chose for another method. 
+1. Zapier was being recommended to me for using google calendar, it is a tool that helps you automate repetitive tasks between two or more apps—no code necessary. supposedly you can easily link google calendar with arduino. So i tried it, i was following this tutorial, i could not find that much about connecting zapier google calendar to arduino thttps://learn.adafruit.com/gmailbox/zapier-setup. I created an account on Zapier, i connected my simpel google calendar to zapier. 
+<img width="300" alt="Schermafbeelding 2023-02-03 om 07 15 13" src="https://user-images.githubusercontent.com/94360732/216526347-2fb1993b-83bb-4aa6-8cea-a28e28bcd63c.png">
+
+After putting my google calendars details and connecting it through zapier, i think i got an example code?
+<img width="1321" alt="Schermafbeelding 2023-02-03 om 07 16 30" src="https://user-images.githubusercontent.com/94360732/216526520-ed9df6aa-98e0-4af1-914d-6fa54f4c256c.png">
+
+Then i tried to connect it with arduino, but i couldn't find the arduino
+<img width="820" alt="Schermafbeelding 2023-02-03 om 07 18 15" src="https://user-images.githubusercontent.com/94360732/216526798-b2f3f95e-42d0-4c7b-b7f7-35291e85a81b.png">
+
+Yeah from there i didn't know where to go, because all i could see is an example code that i can't use. The example is a basic code and my details aren't in it. I was trying to find new articles about connecting the arduino (because they underwent new changes), but sadly enough i couldn’t find them. So i had to give up sadly
+
 2. I couldn't run the code in google app script, i kept getting this error. I googled this and it means the variables aren't correct, i tried everything even tried to put my own variables, but it wasn't working out. 
 
 <img width="1111" alt="Schermafbeelding 2022-10-27 om 14 12 34" src="https://user-images.githubusercontent.com/94360732/198281103-00c12ab8-aeed-40ff-8a66-adc6b1c8994a.png">
-
 
 
 <img width="886" alt="Schermafbeelding 2022-10-27 om 14 07 19" src="https://user-images.githubusercontent.com/94360732/198280128-285715f2-657f-4bc5-b068-b96a899cbe8a.png">
@@ -154,7 +171,13 @@ I didn't honestly spend that much time, if i had taken the whole week, maybe i c
 
 # Sources
 To connect google calendar with arduino i used this tutorial.
+https://github.com/SensorsIot/Reminder-with-Google-Calender
 https://youtu.be/sm1-l5-z3ag
+https://www.youtube.com/watch?v=sm1-l5-z3ag&t=467s
+
+To connect to zapier
+thttps://learn.adafruit.com/gmailbox/zapier-setup
+
 
  
 
