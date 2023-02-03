@@ -53,8 +53,10 @@ The GND (LEDstrip) wire on GND (arduino board)
 
 
 
-**Fastled code**
+**Fastled code** 
+
 Put this code in your arduino file
+
 ```
 #include <FastLED.h>
 
